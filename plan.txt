@@ -1,0 +1,71 @@
+🌳 Day 1 – Tuesday: Tree & Binary Search Tree
+🎯 Goal:
+Understand Tree and BST concepts clearly.
+Complete 3 workouts each.
+📘 Study:
+Tree Basics
+What is a tree, root, node, leaf, height, depth, etc.
+Types: Binary tree, Full, Complete, Balanced.
+Tree traversals (Preorder, Inorder, Postorder).
+Binary Search Tree (BST)
+Properties of BST.
+Operations: insert, search (contains), delete.
+🧠 Workouts:
+Create a Binary Tree and perform all 3 traversals.
+Create a BST with insert, contains, and delete.
+Find the closest value to a given number in BST.
+Validate if a tree is a BST.
+
+
+
+🧱 Day 2 – Wednesday: Heap & Heap Sort
+🎯 Goal:
+Understand Min Heap, Max Heap.
+Learn Heap Sort.
+📘 Study:
+Heap Basics
+Wht is a heap (Min & Max)?
+Complete binary tree representation (array-based).
+Operations: insert, remove, build heap.
+Heap Sort
+Concept: Build max heap → swap root → heapify.
+🧠 Workouts:
+Implement Min Heap & Max Heap classes.
+Practice insert() and remove() operations.
+Build heap from array.
+Implement Heap Sort (ascending & descending).
+
+
+
+🔤 Day 3 – Thursday: Trie
+🎯 Goal:
+Understand prefix tree (Trie).
+Learn insertion, search, and deletion.
+📘 Study:
+Trie Concepts
+Node structure.
+Insert, Search, Delete operations.
+Use case: autocomplete, dictionary search.
+🧠 Workouts:
+Implement Trie with insert, search, delete.
+Find all words with a given prefix.
+Count total words in Trie.
+
+
+
+🌐 Day 4 – Friday: Graphs & Traversals
+🎯 Goal:
+Learn Graph concepts, representation, and traversals.
+📘 Study:
+Graph Basics
+Types: Directed, Undirected, Weighted, Unweighted.
+Representation: Adjacency list/matrix.
+Graph Traversals
+BFS (Breadth-First Search).
+DFS (Depth-First Search).
+🧠 Workouts:
+Create a Graph using adjacency list.
+Implement BFS and DFS.
+Detect cycle in undirected graph.
+💪 Bonus (Optional / Weekend Catch-up)
+Solve 3 problems per structure (Tree, BST, Heap, Trie, Graph) from platforms like LeetCode, HackerRank, or GeeksforGeeks.
